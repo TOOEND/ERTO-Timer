@@ -1,0 +1,17 @@
+# Lingkungan Python
+.venv/
+__pycache__/
+*.pyc
+
+# Hasil build dan uji
+build/
+dist/
+hasil_uji/
+
+# Mode portabel: data pengguna
+portable.txt
+settings.json
+/sounds/
+
+# Ikon lama, tidak dipakai lagi
+/icon.ico
